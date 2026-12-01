@@ -9,6 +9,20 @@ func (s *CharacterService) SetMaxHp(newHp int) (models.Character, error) {
 	})
 }
 
+func (s *CharacterService) SetCurrHp(currHp int) (models.Character, error) {
+	return s.update("set curr hp", func(c *models.Character) error {
+		c.Health.SetCurrHp(currHp)
+		return nil
+	})
+}
+
+func (s *CharacterService) SetTempHp(tempHp int) (models.Character, error) {
+	return s.update("set temp hp", func(c *models.Character) error {
+		c.Health.SetTempHp(tempHp)
+		return nil
+	})
+}
+
 func (s *CharacterService) Heal(amount int) (models.Character, error) {
 	return s.update("heal", func(c *models.Character) error {
 		c.Health.Heal(amount)

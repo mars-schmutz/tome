@@ -16,6 +16,14 @@ func (ch *CharHealth) SetMaxHp(newHp int) {
 	ch.MaxHp = newHp
 }
 
+func (ch *CharHealth) SetCurrHp(currHp int) {
+	ch.CurrHp = currHp
+}
+
+func (ch *CharHealth) SetTempHp(tempHp int) {
+	ch.TempHp = tempHp
+}
+
 func (ch *CharHealth) Heal(amount int) {
 	ch.CurrHp += amount
 	if ch.CurrHp > ch.MaxHp {

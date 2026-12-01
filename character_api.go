@@ -146,6 +146,22 @@ func (api *CharacterApi) SetMaxHp(newHp int) (models.Character, error) {
 	return c, err
 }
 
+func (api *CharacterApi) SetCurrHp(currHp int) (models.Character, error) {
+	c, err := api.svc.SetCurrHp(currHp)
+	if err != nil {
+		log.Printf("SetCurrHp(%d): %v", currHp, err)
+	}
+	return c, err
+}
+
+func (api *CharacterApi) SetTempHp(tempHp int) (models.Character, error) {
+	c, err := api.svc.SetTempHp(tempHp)
+	if err != nil {
+		log.Printf("SetTempHp(%d): %v", tempHp, err)
+	}
+	return c, err
+}
+
 func (api *CharacterApi) Heal(amount int) (models.Character, error) {
 	c, err := api.svc.Heal(amount)
 	if err != nil {
