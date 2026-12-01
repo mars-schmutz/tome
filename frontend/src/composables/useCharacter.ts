@@ -11,6 +11,15 @@ import {
   SetLevel,
   SetScores,
   SetSaveProficiency,
+  SetMaxHp,
+  Heal,
+  TakeDamage,
+  SetHitDice,
+  SetArmorClass,
+  SetInitiative,
+  SetSpeed,
+  SetDeathSaves,
+  SetDeathFails,
 } from "../../wailsjs/go/main/CharacterApi";
 import { models } from "../../wailsjs/go/models";
 import type { Ability } from "../utils/character";
@@ -68,3 +77,17 @@ export const setScore = (ability: Ability, value: number) => {
 
 export const setSaveProficiency = (ability: Ability, prof: boolean) =>
   run(() => SetSaveProficiency(ability, prof));
+
+export const setInitiative = (initiative: number) =>
+  run(() => SetInitiative(initiative));
+
+export const setSpeed = (speed: number) => run(() => SetSpeed(speed));
+
+// Health
+export const setMaxHp = (newHp: number) => run(() => SetMaxHp(newHp));
+export const heal = (amount: number) => run(() => Heal(amount));
+export const takeDamage = (amount: number) => run(() => TakeDamage(amount));
+export const setHitDice = (dice: string) => run(() => SetHitDice(dice));
+export const setArmorClass = (ac: number) => run(() => SetArmorClass(ac));
+export const setDeathSaves = (saves: number) => run(() => SetDeathSaves(saves));
+export const setDeathFails = (fails: number) => run(() => SetDeathFails(fails));
