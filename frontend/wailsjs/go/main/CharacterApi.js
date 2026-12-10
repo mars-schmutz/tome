@@ -38,6 +38,10 @@ export function SetClass(arg1) {
   return window['go']['main']['CharacterApi']['SetClass'](arg1);
 }
 
+export function SetCurrHp(arg1) {
+  return window['go']['main']['CharacterApi']['SetCurrHp'](arg1);
+}
+
 export function SetDeathFails(arg1) {
   return window['go']['main']['CharacterApi']['SetDeathFails'](arg1);
 }
@@ -92,6 +96,10 @@ export function SetSpeed(arg1) {
 
 export function SetSpellcastingAbility(arg1) {
   return window['go']['main']['CharacterApi']['SetSpellcastingAbility'](arg1);
+}
+
+export function SetTempHp(arg1) {
+  return window['go']['main']['CharacterApi']['SetTempHp'](arg1);
 }
 
 export function TakeDamage(arg1) {

@@ -20,6 +20,8 @@ import {
   SetSpeed,
   SetDeathSaves,
   SetDeathFails,
+  SetCurrHp,
+  SetTempHp,
 } from "../../wailsjs/go/main/CharacterApi";
 import { models } from "../../wailsjs/go/models";
 import type { Ability } from "../utils/character";
@@ -91,3 +93,5 @@ export const setHitDice = (dice: string) => run(() => SetHitDice(dice));
 export const setArmorClass = (ac: number) => run(() => SetArmorClass(ac));
 export const setDeathSaves = (saves: number) => run(() => SetDeathSaves(saves));
 export const setDeathFails = (fails: number) => run(() => SetDeathFails(fails));
+export const setCurrHp = (currHp: number) => run(() => SetCurrHp(currHp));
+export const setTempHp = (tempHp: number) => run(() => SetTempHp(tempHp));

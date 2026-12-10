@@ -20,6 +20,8 @@ export function SetBackground(arg1:string):Promise<models.Character>;
 
 export function SetClass(arg1:string):Promise<models.Character>;
 
+export function SetCurrHp(arg1:number):Promise<models.Character>;
+
 export function SetDeathFails(arg1:number):Promise<models.Character>;
 
 export function SetDeathSaves(arg1:number):Promise<models.Character>;
@@ -47,5 +49,7 @@ export function SetSkillTier(arg1:string,arg2:number):Promise<models.Character>;
 export function SetSpeed(arg1:number):Promise<models.Character>;
 
 export function SetSpellcastingAbility(arg1:string):Promise<models.Character>;
+
+export function SetTempHp(arg1:number):Promise<models.Character>;
 
 export function TakeDamage(arg1:number):Promise<models.Character>;
